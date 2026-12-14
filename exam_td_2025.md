@@ -11,7 +11,7 @@
 - C) La facturación se realiza a nivel de proyecto
 - D) La activación de API's en Google Cloud se realiza por cada proyecto
 
-**Solución: C, D** 
+**Solución: C, D**     
 
 
 ## **2. Virtual Private Clouds (VPC)**
